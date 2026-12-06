@@ -6,7 +6,7 @@ langsung menyala. Dua papan ESP32 bicara langsung lewat ESP-NOW
 nomor kamar, jadi perawat tahu persis siapa yang memanggil. Lampu tetap
 menyala sampai perawat menekan tombol reset.
 
-Video: link menyusul setelah upload
+Video: https://youtube.com/shorts/EwyrE5sKYQM
 
 ![Skema](schematic.png)
 
